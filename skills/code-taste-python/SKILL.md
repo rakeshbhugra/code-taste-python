@@ -26,8 +26,10 @@ The full doc set is at `./docs/architecture/`:
 | `performance.md` | Profiling vs tracing vs load testing, prod failure modes |
 | `logging.md` | Structured logging, log levels, what to log where |
 | `instrumentation.md` | Metrics, traces, observability seams |
+| `containerization.md` | Dockerfiles, dev hot-reload + debugpy, dev-vs-prod parity, AWS managed-service swaps |
+| `infrastructure.md` | CDK/Terraform, provisioning RDS/ElastiCache/SQS/S3, IaC vs. ClickOps |
 
-**Don't load all of them. Load the 1–3 that match the task.** For a service review: Domain + Service + UoW. For new project setup: Project Structure + Testing. For "what am I missing?": README (vocab/dep rule) + the doc closest to the gap.
+**Don't load all of them. Load the 1–3 that match the task.** For a service review: Domain + Service + UoW. For new project setup: Project Structure + Testing. For "what am I missing?": README (vocab/dep rule) + the doc closest to the gap. For "how do I take this to prod?": Containerization + Infrastructure.
 
 ## Step 2 — Match task to review mode
 
