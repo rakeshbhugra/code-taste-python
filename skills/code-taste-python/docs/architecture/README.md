@@ -73,6 +73,11 @@ Read these in order. Each one assumes the previous.
 - [Code-Level Instrumentation](./instrumentation.md) — *what to wire into your code*: custom spans, health checks, metrics, pytest-benchmark, latency budgets — companion to performance.md
 - [Logging & Observability](./logging.md) — structured logging with structlog, correlation IDs, ASGI middleware (not HTTP), what to log / never log, the FastAPI 2026 stack
 
+### Shipping it — dev to prod
+
+- [Containerization & Environment Parity](./containerization.md) — three setups (dev hot-reload + attachable `debugpy`, stable artifact, AWS managed-service swap), why dev/prod differ on purpose, parity as the dependency rule
+- [Infrastructure as Code](./infrastructure.md) — CDK vs. Terraform, your stack *is* your adapter list, ClickOps vs. reproducible environments, match rigor to stage (PaaS before Fargate)
+
 ### Why this order
 
 - **Repository** only makes sense once you know what a *Domain* is (because a Repository is "a thing that stores Domain entities").
